@@ -2,10 +2,10 @@
 
 Two small repositories that show what "version everything useful" looks like for non-code material.
 
-## A. `presto-meeting-notes`
+## A. `team-meeting-notes`
 
 ```
-presto-meeting-notes/
+team-meeting-notes/
 ├── README.md              how we take notes; where to find what
 ├── 2026/
 │   ├── 2026-01-12-kickoff.md

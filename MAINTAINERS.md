@@ -49,7 +49,7 @@ bash 01-setup/verify-setup/check_setup.sh
 - Policy on open-source code, licences and intellectual property (see [good practices](06-good-practices/README.md)).
 - Licence for this handbook itself (suggested once the policy is known: CC BY 4.0 for the text).
 - Who the owners of the GitHub organisation are (at least two people).
-- Where the REMHI-level index will live.
+- Where a higher-level index (linking the handbooks of several units) will live.
 
 ## Suggested next steps
 

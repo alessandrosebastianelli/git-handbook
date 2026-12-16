@@ -1,7 +1,7 @@
 # Git & GitHub Handbook
 
 A practical guide to versioning **code, documents and anything else worth keeping**.
-Written for the PRESTO unit (REMHI division, CMCC), useful to anyone.
+Written for research teams and units, useful to anyone.
 
 **No prior knowledge needed.** If you can type a command in a terminal, you can follow this handbook.
 Experts: look for the collapsible 🔬 *Going deeper* boxes.

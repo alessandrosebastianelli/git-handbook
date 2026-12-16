@@ -80,6 +80,6 @@ date-released: 2026-01-31
 
 ## Repository names
 
-Lowercase, words separated by hyphens, descriptive: `lst-anomaly-downloader`, `presto-handbook`. Avoid dates, "final", and personal names.
+Lowercase, words separated by hyphens, descriptive: `lst-anomaly-downloader`, `team-handbook`. Avoid dates, "final", and personal names.
 
 Back to [Good practices](README.md).
