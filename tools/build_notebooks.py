@@ -8,7 +8,7 @@ import json
 import pathlib
 
 OUT = pathlib.Path(__file__).resolve().parent.parent / "notebooks"
-REPO = "YOUR-ORG/git-handbook"
+REPO = "alessandrosebastianelli/git-handbook"
 
 
 def md(text):

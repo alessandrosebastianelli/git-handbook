@@ -3,17 +3,11 @@
 ## Publish the handbook
 
 1. Create the repository (suggested name `git-handbook`) in the organisation.
-2. Replace the placeholder in all links (Colab buttons):
-
-   ```bash
-   # macOS / Linux / Git Bash. Replace MY-ORG and the repo name if different
-   grep -rl "YOUR-ORG/git-handbook" --include="*.md" --include="*.ipynb" . \
-     | xargs sed -i.bak 's#YOUR-ORG/git-handbook#MY-ORG/git-handbook#g'
-   find . -name "*.bak" -delete
-   ```
-
-   On macOS `sed -i.bak` is required as written; on Linux it also works.
-3. Commit and push to `main`.
+2. Nothing to edit: the workflow `.github/workflows/fix-colab-links.yml` rewrites every "Open in Colab" link to the repository it runs in, on each push to `main`. Move or copy the handbook to another account or organisation and the links fix themselves after the first push (a bot commit "Update Colab links…" appears).
+   - Needs *Settings → Actions → General → Workflow permissions* to allow writing (the workflow requests it; an organisation policy can forbid it).
+   - On a **fork**, GitHub disables Actions until the owner enables them; or run by hand: `python3 tools/fix_colab_links.py owner/name`.
+   - If `main` is protected against direct pushes, the bot commit is rejected: run the script by hand and open a pull request.
+3. Push to `main`.
 
 ## Colab notebooks and private repositories
 

@@ -29,10 +29,10 @@ Click, wait a few seconds, run the cells. Each notebook is a safe sandbox: nothi
 
 | Notebook | You will practise | |
 |---|---|---|
-| 01 · First repository | `init`, `add`, `commit`, `diff`, `log`, `.gitignore`, undo | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-ORG/git-handbook/blob/main/notebooks/01_first_repo.ipynb) |
-| 02 · Branches and merge | `switch -c`, parallel work, `merge` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-ORG/git-handbook/blob/main/notebooks/02_branches_and_merge.ipynb) |
-| 03 · Two colleagues | Alice and Bob sharing a repository: `clone`, `push`, `pull`, rejected push | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-ORG/git-handbook/blob/main/notebooks/03_two_colleagues.ipynb) |
-| 04 · Merge conflict | Cause a conflict on purpose and resolve it | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-ORG/git-handbook/blob/main/notebooks/04_merge_conflict.ipynb) |
+| 01 · First repository | `init`, `add`, `commit`, `diff`, `log`, `.gitignore`, undo | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alessandrosebastianelli/git-handbook/blob/main/notebooks/01_first_repo.ipynb) |
+| 02 · Branches and merge | `switch -c`, parallel work, `merge` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alessandrosebastianelli/git-handbook/blob/main/notebooks/02_branches_and_merge.ipynb) |
+| 03 · Two colleagues | Alice and Bob sharing a repository: `clone`, `push`, `pull`, rejected push | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alessandrosebastianelli/git-handbook/blob/main/notebooks/03_two_colleagues.ipynb) |
+| 04 · Merge conflict | Cause a conflict on purpose and resolve it | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alessandrosebastianelli/git-handbook/blob/main/notebooks/04_merge_conflict.ipynb) |
 
 Notebooks are for *learning the commands*. If you only version documents, do the same steps on your own computer, as explained in every section: the commands are identical.
 

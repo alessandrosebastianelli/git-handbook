@@ -34,6 +34,6 @@ Not sure? Inside the organisation use **shared repository**. Use **fork** to con
 4. [Issues and reviews](issues-and-reviews.md): tracking work and reviewing each other
 
 Want to see it with real people? [05 · Two colleagues example](../05-two-colleagues-example/README.md) goes through it end to end, and notebook 03 lets you rehearse it in a sandbox:
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-ORG/git-handbook/blob/main/notebooks/03_two_colleagues.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alessandrosebastianelli/git-handbook/blob/main/notebooks/03_two_colleagues.ipynb)
 
 ![Animated: Alice pushes, Bob pulls](../assets/two-colleagues.svg)

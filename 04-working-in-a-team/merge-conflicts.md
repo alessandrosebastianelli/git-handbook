@@ -1,6 +1,6 @@
 # Merge conflicts
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-ORG/git-handbook/blob/main/notebooks/04_merge_conflict.ipynb) *Cause one on purpose and fix it, in a sandbox.*
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alessandrosebastianelli/git-handbook/blob/main/notebooks/04_merge_conflict.ipynb) *Cause one on purpose and fix it, in a sandbox.*
 
 ## What is it?
 

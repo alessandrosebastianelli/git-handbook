@@ -2,7 +2,7 @@
 
 **Story.** Alice and Bob must write a short report on land-surface temperature, together. Alice owns the project; Bob joins. Same steps work for code, documents or both.
 
-Want to rehearse first, without GitHub? [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-ORG/git-handbook/blob/main/notebooks/03_two_colleagues.ipynb)
+Want to rehearse first, without GitHub? [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alessandrosebastianelli/git-handbook/blob/main/notebooks/03_two_colleagues.ipynb)
 
 ![Animated: Alice pushes, Bob pulls](../assets/two-colleagues.svg)
 

@@ -1,7 +1,7 @@
 # 02 · Your first repository
 
 Time: 30 minutes. You need [the setup](../01-setup/README.md) done, or use the notebook instead:
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-ORG/git-handbook/blob/main/notebooks/01_first_repo.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alessandrosebastianelli/git-handbook/blob/main/notebooks/01_first_repo.ipynb)
 
 ![Terminal recording: first commit](../assets/first-commit.gif)
 

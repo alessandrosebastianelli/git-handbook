@@ -2,7 +2,7 @@
 
 Even alone, Git gives you a safety net, a lab notebook, and a backup.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-ORG/git-handbook/blob/main/notebooks/02_branches_and_merge.ipynb) *Branches and merge, in a sandbox.*
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/alessandrosebastianelli/git-handbook/blob/main/notebooks/02_branches_and_merge.ipynb) *Branches and merge, in a sandbox.*
 
 ## The daily loop
 
